@@ -1,0 +1,32 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add book</title>
+</head>
+
+<body>
+    <section class='login' id='login'>
+        <div class='head'>
+            <h1 class='company'>Add New Book</h1>
+        </div>
+        <p class='msg'>Enter information of book you want to add</p>
+        <div class='form center'>
+            <form method="post">
+                <input type="text" name=isbn placeholder='ISBN' class='text' required pattern="\d{8}" title="The number must be 8 digits!"><br><br>
+                <input type=text name=title placeholder="Title" class='text' required /><br><br>
+                <input type=text name=author placeholder="Author" class='text' required/><br><br>
+                <input type="text" name=price placeholder="Price" class='text' required pattern="^[1-9]\d*$" title="Please enter a positive number!"/><br><br>
+                <input type="text" name=pages placeholder="Pages" class='text' required pattern="^[1-9]\d*$" title="Please enter a positive number!"/><br><br>
+                <input type="submit" value="Add" class="btn-login"/><br><br>
+            </form>
+        </div>
+    </section>
+
+    
+</body>
+</html>
+{% endblock %}

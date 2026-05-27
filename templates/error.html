@@ -1,0 +1,53 @@
+{% extends 'layout.html' %}
+
+
+{% block content %}
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .green
+    {
+      text-align: center;
+      color: white;
+            background: background: #136a8a;
+            background: 
+                -webkit-linear-gradient(to right, #267871, #136a8a);
+            background: 
+                linear-gradient(to right, #267871, #136a8a);
+            margin: 50px auto 20px auto;
+            box-shadow: 
+                0px 2px 10px rgba(0,0,0,0.2), 
+                0px 10px 20px rgba(0,0,0,0.3), 
+                0px 30px 60px 1px rgba(0,0,0,0.5);
+            border-radius: 8px;
+            padding: 10px;
+    }
+  </style>
+ </head>
+ <body>
+    <div class="green">
+    <h2>Something went wrong !</h2>
+    <br>
+    <h1>{{error_text}}</h1>
+  
+  </div>
+
+{% if source == 'newbook' %}
+  <a href="/newbook"><button class="main-btn">Try Again</button></a>
+{% elif source == 'update' %}
+  <a href="/update"><button class="main-btn">Try Again</button></a>
+{% elif source == 'find' %}
+  <a href="/find"><button class="main-btn">Try Again</button></a>
+{% elif source == 'delete' %}
+  <a href="/delete"><button class="main-btn">Try Again</button></a>
+  {%endif%}
+ </body>
+ </html>
+
+{% endblock %}
+

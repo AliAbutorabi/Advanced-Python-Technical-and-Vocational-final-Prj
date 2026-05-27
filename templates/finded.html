@@ -1,0 +1,55 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Update Book</title>
+    
+    <style>
+      
+  
+        table {
+            color: white;
+            background: background: #136a8a;
+            background: 
+                -webkit-linear-gradient(to right, #267871, #136a8a);
+            background: 
+                linear-gradient(to right, #267871, #136a8a);
+            margin: 50px auto 20px auto;
+            box-shadow: 
+                0px 2px 10px rgba(0,0,0,0.2), 
+                0px 10px 20px rgba(0,0,0,0.3), 
+                0px 30px 60px 1px rgba(0,0,0,0.5);
+            border-radius: 8px;
+            padding: 10px;
+
+        }
+
+  </style>
+</head>
+<body>
+  <div >
+
+  <table style="width:100%">
+    
+    <tr>
+        <th>ISBN</th>
+        <th>Title</th>
+        <th>Author</th>
+        <th>Price</th>
+        <th>Pages</th>
+      </tr>
+      <tr>
+        {% for i in range(book|length - 1) %}
+        <td>{{book[i+1]}}</td>
+        {% endfor %}
+      </tr>
+    </table> 
+  </div>
+  <a href="/update" style="margin: 50px;"><button class="btn-login" >Edit Book</button></a>
+
+  </body>
+
+  {% endblock %}

@@ -1,0 +1,71 @@
+{% extends 'layout.html' %}
+
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    table {
+      font-size: 25px;
+      font-weight: bold;
+            color: white;
+            background: background: #136a8a;
+            background: 
+                -webkit-linear-gradient(to right, #267871, #136a8a);
+            background: 
+                linear-gradient(to right, #267871, #136a8a);
+            margin: 50px auto 20px auto;
+            box-shadow: 
+                0px 2px 10px rgba(0,0,0,0.2), 
+                0px 10px 20px rgba(0,0,0,0.3), 
+                0px 30px 60px 1px rgba(0,0,0,0.5);
+            border-radius: 8px;
+            padding: 10px;
+            
+        }
+    
+  </style>
+</head>
+<body>
+  <div >
+    <table style="width:100%">
+        <tr>
+          <th>نام</th>
+          <td>علی</td>
+        </tr>
+        <tr>
+          <th>نام خانوادگی</th>
+          <td>ابوترابی</td>
+        </tr>
+        <tr>
+          <th>شماره تماس</th>
+          <td>09134276941</td>
+        </tr>
+        <tr>
+          <th>ایمیل</th>
+          <td>aliabutorabi2005@gmail.com</td>
+        </tr>
+        <tr>
+          <th>توضیحات</th>
+          <td>پروژه پایانی دوره پیشرفته پایتون گروه 0204</td>
+        </tr>
+        {%for book in allbooks %}
+        <tr>
+          <td>{{allbooks.index(book) + 1}}</td>
+          <td>{{book[1]}}</td>
+          <td>{{book[2]}}</td>
+          <td>{{book[3]}}</td>
+          <td>{{book[4]}}</td>
+          <td>{{book[5]}}</td>
+          
+        </tr>
+        {% endfor %}
+      </table> 
+    </div>
+    </body>
+</html>
+{% endblock %}
