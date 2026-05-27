@@ -34,6 +34,7 @@ project/
 ├── Book_Class.py
 ├── Model.py
 ├── templates/
+├── static/
 │
 ├── requirements.txt
 └── README.md
