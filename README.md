@@ -169,7 +169,7 @@ and displays friendly error pages.
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/AliAbutorabi/Advanced-Python-Technical-and-Vocational-final-Prj.git
 ```
 
 ---
@@ -177,7 +177,7 @@ git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
 ## 2. Open Project Folder
 
 ```bash
-cd YOUR_REPOSITORY
+cd Advanced-Python-Technical-and-Vocational-final-Prj
 ```
 
 ---
